@@ -2,14 +2,14 @@
   "user": "-XWPfk4AAAAJ",
   "name": "Linzongying 林宗莹",
   "paper_count": 10,
-  "citations_all": 258,
-  "citations_recent": 258,
+  "citations_all": 260,
+  "citations_recent": 260,
   "h_index_all": 6,
   "h_index_recent": 6,
   "i10_index_all": 4,
   "i10_index_recent": 4,
-  "updated_at": "2026-12-11T18:55:00Z",
-  "updated_at_local": "2026-12-11 18:55 UTC",
+  "updated_at": "2026-12-12T17:35:57Z",
+  "updated_at_local": "2026-12-12 17:35 UTC",
   "source": "https://scholar.google.com/citations?user=-XWPfk4AAAAJ&hl=en",
   "provider": "serpapi",
   "articles": [
@@ -21,7 +21,7 @@
     {
       "scholar_id": "u-x6o8ySG0sC",
       "title": "Multi-transsp: Multimodal transformer for survival prediction of nasopharyngeal carcinoma patients",
-      "citations": 56
+      "citations": 57
     },
     {
       "scholar_id": "M3ejUd6NZC8C",
@@ -31,7 +31,7 @@
     {
       "scholar_id": "qxL8FJ1GzNcC",
       "title": "Navigating chemical-linguistic sharing space with heterogeneous molecular encoding",
-      "citations": 13
+      "citations": 14
     },
     {
       "scholar_id": "MXK_kJrjxJIC",
